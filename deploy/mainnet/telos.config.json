@@ -1,0 +1,7 @@
+{
+  "chain": "telos",
+  "vaultContract": "clm.vault",
+  "registryContract": "clm.registry",
+  "rpcEndpoint": "https://telos.greymass.com",
+  "alcorApi": "https://telos.alcor.exchange/api/v2"
+}

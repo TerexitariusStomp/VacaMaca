@@ -1,0 +1,7 @@
+{
+  "chain": "eos",
+  "vaultContract": "clm.vault",
+  "registryContract": "clm.registry",
+  "rpcEndpoint": "https://eos.greymass.com",
+  "alcorApi": "https://eos.alcor.exchange/api/v2"
+}

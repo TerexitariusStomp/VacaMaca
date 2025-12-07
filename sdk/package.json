@@ -1,0 +1,16 @@
+{
+  "name": "@alcorclm/sdk",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@wharfkit/antelope": "^1.0.0",
+    "@wharfkit/session": "^1.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

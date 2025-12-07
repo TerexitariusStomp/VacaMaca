@@ -1,0 +1,7 @@
+{
+  "chain": "wax-testnet",
+  "vaultContract": "clm.vault",
+  "registryContract": "clm.registry",
+  "rpcEndpoint": "https://testnet.waxsweden.org",
+  "alcorApi": "https://testnet.alcor.exchange/api/v2"
+}

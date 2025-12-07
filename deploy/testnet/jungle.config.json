@@ -1,0 +1,7 @@
+{
+  "chain": "jungle",
+  "vaultContract": "clm.vault",
+  "registryContract": "clm.registry",
+  "rpcEndpoint": "https://jungle4.greymass.com",
+  "alcorApi": "https://jungle.alcor.exchange/api/v2"
+}

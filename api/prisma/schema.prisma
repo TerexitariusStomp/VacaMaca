@@ -1,0 +1,18 @@
+// Placeholder Prisma schema
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Snapshot {
+  id        Int      @id @default(autoincrement())
+  vault     String
+  timestamp DateTime
+  totalA    String
+  totalB    String
+  totalShares String
+}

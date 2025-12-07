@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  keeper:
+    build: .
+    environment:
+      - KEEPER_PRIVATE_KEY=${KEEPER_PRIVATE_KEY}
+    restart: unless-stopped

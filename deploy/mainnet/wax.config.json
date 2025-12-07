@@ -1,0 +1,7 @@
+{
+  "chain": "wax",
+  "vaultContract": "clm.vault",
+  "registryContract": "clm.registry",
+  "rpcEndpoint": "https://wax.greymass.com",
+  "alcorApi": "https://wax.alcor.exchange/api/v2"
+}

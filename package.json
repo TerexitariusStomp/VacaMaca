@@ -1,0 +1,24 @@
+{
+  "name": "alcor-clm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Automated Concentrated Liquidity Manager for Alcor Exchange (Antelope chains)",
+  "license": "MIT",
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.16"
+  },
+  "workspaces": [
+    "contracts",
+    "strategies",
+    "keeper",
+    "sdk",
+    "web",
+    "api"
+  ]
+}
